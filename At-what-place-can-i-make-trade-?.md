@@ -1,0 +1,1 @@
+Here is a link to the trading page [TRADE](https://exchange.skincoin.org/balance?type=trades)
