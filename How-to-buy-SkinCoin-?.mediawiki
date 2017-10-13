@@ -1,0 +1,1 @@
+To accept and pay, you need to integrate with the payment module - SkinCoin Payment Service. Get SkinCoin payment module on GitHub ( https://github.com/Steamtradenet/skincoin-payment-service ).  Just get SkinCoin payment module on GitHub and quick you will be able to accept and withdraw in SKIN and ETHER.
