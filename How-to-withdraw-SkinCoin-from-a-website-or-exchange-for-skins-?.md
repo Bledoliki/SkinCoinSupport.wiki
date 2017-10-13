@@ -1,0 +1,1 @@
+If you want to withdraw SkinCoin from a website or exchange for skins, you do not need to create a store with skins inside your site. You can exchange SkinCoin for skins at SkinExchanger service [EXCHANGE](https://exchange.skincoin.org/buy/csgo/)
