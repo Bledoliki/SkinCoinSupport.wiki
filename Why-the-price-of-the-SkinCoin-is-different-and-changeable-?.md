@@ -1,0 +1,1 @@
+We analyse multiple sources to get the minimum price for Steam items. In some cases, the price on the exchanger may be less than on Steam market. This means the item may be bought on other markets at this price.
