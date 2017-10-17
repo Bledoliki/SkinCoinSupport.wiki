@@ -1,0 +1,1 @@
+We always warned about these scams. Watch out for scammers! **We will never send you our wallet address in a direct message or over the slack bot! You should report us or inform us first about that scam offer.**
