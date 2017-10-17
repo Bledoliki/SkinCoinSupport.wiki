@@ -1,1 +1,1 @@
-You can read the whitepaper on this [link](https://medium.com/p/e950e38185e4/edit). For now, we have this document only in english language.
+You can read the whitepaper on this [link](https://skincoin.org/whitepaper.pdf). For now, we have this document only in english language.
