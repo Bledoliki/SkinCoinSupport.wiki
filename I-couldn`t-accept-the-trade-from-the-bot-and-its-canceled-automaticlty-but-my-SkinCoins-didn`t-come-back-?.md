@@ -1,0 +1,1 @@
+Send us your transaction ID. Repeat your trade on this [LINK](https://exchange.skincoin.org/balance?type=trades)
